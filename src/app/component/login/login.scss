@@ -1,0 +1,35 @@
+.mail{
+     margin-left: 60px;
+         margin-bottom: 10px;
+}
+.pd{
+        margin-left: 26px;
+    margin-bottom: 10px;
+}
+
+
+    .card{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 500px;
+    margin-left: 500px;
+
+}
+.lg{
+        text-align: center;
+    font-size: 25px;
+    color: red;
+    margin-bottom: 40px;
+}
+.submit{
+    font-size: 18px;
+    margin-top: 20px;
+    /* text-align: center; */
+    margin-left: 100px;
+    padding: 5px;
+    color: var(--bs-white);
+    background-color: black;
+
+}

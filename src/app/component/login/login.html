@@ -1,0 +1,30 @@
+<p>login works!</p>
+<div class="card">
+    <form [formGroup]="login" (ngSubmit)="submit()">
+<div class="email">
+    <h1 class="lg"> Login Details</h1>
+ @if (issubmitted) {
+  @if (isvisible) {
+    <p>Login Successful</p>
+  } @else {
+    <p>Invalid Email or Password</p>
+  }
+}
+  <label class="em">
+        Email:
+    </label>
+<input type="text" class="mail" placeholder="Enter Email Detaila" formControlName="email" ><br>
+
+</div>
+
+<div class="pass">
+  <label class="pde">
+        Password :
+    </label>
+<input type="text" class="pd" placeholder="Enter Password" formControlName="password" ><br>
+</div>
+<button class="submit">Submit</button>
+</form>
+</div>
+
+ 

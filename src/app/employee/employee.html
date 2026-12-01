@@ -1,0 +1,88 @@
+<div class="card">
+    <h2 class="RF"> Registration Form </h2>
+    <div class="cardform">
+
+
+         
+        <form [formGroup]="empform" (ngSubmit)="register()">
+
+            <div class="card1">
+
+
+                <div class="firstname">
+                    <label for="firstname" class="FN">First Name:</label>
+                    <input type="text" class="firstname1" formControlName="firstname" id="firstname" name="firstname"
+                        placeholder="Enter First name"><br>
+@if (empform.controls['firstname'].touched &&
+     empform.controls['firstname'].errors?.['required']){
+                        <span class="fn2"> This field is required</span>
+                       }
+                </div>
+
+
+                <div class="lastname">
+                    <label for="lastname" class="LN">Last Name:</label>
+                    <input type="text" class="lastname1" formControlName="lastname" id="lastname" name="lastname"
+                        placeholder="Enter Last name"><br>
+                      @if (empform.controls['lastname'].touched &&
+     empform.controls['lastname'].errors?.['required']){
+                            <p class="ln1">This field is required</p>
+                        }
+                </div>
+
+
+                <div class="Email">
+                    <label for="email" class="email">Email:</label>
+                    <input type="email" class="email1" formControlName="email" id="email" name="email"
+                        placeholder="Enter email"><br>
+                        @if (empform.controls['email'].touched &&
+     empform.controls['email'].errors?.['required']){
+                          <span class="em"  > This field is required</span>
+                        }
+                </div>
+
+
+                <div class="password">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" formControlName="password"  class="password23" name="password"
+                        placeholder="Enter Password"><br>
+                       @if (empform.controls['password'].touched &&
+     empform.controls['password'].errors?.['required']){
+                           <p class="p8" >This field is required</p> 
+                        }
+                </div>
+
+                <div class="confirmpassword">
+                    <label for="confirmpassword" class="cnpassword"> Confirm <br>Password:</label>
+                    <input type="password" class="password1" formControlName="confirmpassword"
+                        id="confirmpassword" name="confirmpassword" placeholder="Enter  Confirm Password">
+                        @if (empform.controls['confirmpassword'].touched &&
+     empform.controls['confirmpassword'].errors?.['required'])
+                       {
+                            <h2 class="cp">This field is required</h2>
+                        }
+                </div>
+
+                <button type="submit"   class="btn">Register</button>
+
+            </div>
+        </form>
+
+    </div>
+
+    <input
+  [formControl]="searchControl"
+  placeholder="Enter username"
+/>
+
+
+<button type="button" (click)="empdetails()"> Employeedetails</button>
+</div>
+<h1>API CALLING</h1>
+ @for(item of data;track item.id){
+    <h1>Title:{{ item.title}}</h1>
+    <h1>price:{{item.price}}</h1>
+    <h1>description:{{item.description}}</h1>
+ }
+ 
+ 

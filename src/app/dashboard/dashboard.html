@@ -1,0 +1,57 @@
+<div class="header">
+  <header class="header1">
+    <i class="bi bi-cart" (click)="oncart()">cart</i>
+  </header>
+
+  <div class="productsdispaly">
+    @for (product of products; track product.id) {
+    <div class="card">
+      <div class="pocoimg">
+        <img [src]="product.productimage" class="image1" [alt]="product.productname">
+
+        <div class="pn">
+          <div class="productnm">
+            <h2 class="p1">{{ product.productname }}</h2>
+          </div>
+
+          <div class="productpc">
+            <h2 class="pc1">{{ product.productprice }}$</h2>
+          </div>
+
+          <button class="cart-btn" (click)="addToCart(product)">
+            <span class="cart">Add to Cart</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</div>
+
+<button class="productcart" (click)="productcart1()">
+  <span class="cart">Productcart </span>
+</button>
+
+@if (showCart) {
+  <h2>My Cart</h2>
+
+  @if (cartList.length === 0) {
+    <p>Your cart is empty.</p>
+  } @else {
+    @for (product of cartList; track $index) {
+      <div class="card">
+        <img
+          [src]="product.productimage"
+          width="100"
+          [alt]="product.productname">
+
+        <h3>{{ product.productname }}</h3>
+        <p>Price: {{ product.productprice }}$</p>
+        
+        <button (click)="removeFromCart($index)">
+          Delete
+        </button>
+      </div>
+    }
+  }
+}

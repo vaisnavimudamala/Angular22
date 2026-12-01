@@ -1,0 +1,43 @@
+
+.card{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 500px;
+    margin-left: 500px;
+
+}
+.PR{
+        color: red;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.pidtotal{
+        margin-bottom: 15px;
+}
+.productid{
+    margin-left: 64px;
+}
+.pidname{
+    margin-bottom: 15px;
+    
+}
+.productname{
+     margin-left: 36px;
+}
+.pde{
+    margin-right: 5px;
+}
+.submit{
+    margin-top: 20px;
+        margin-left: 90px;
+            color: red;
+    padding: 3px;
+}
+th, td {
+  border: 1px solid black;
+ 
+  text-align: center;
+}

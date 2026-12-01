@@ -1,0 +1,41 @@
+<p>dashboard works!</p>
+
+
+
+<div class="header">
+    <h1>Header</h1>
+<button class="bty" type="button" (click)="logout()">Logout</button>  
+    
+</div>
+
+
+
+<div class="content">
+  <h3>Welcome!</h3>
+</div>
+@for(veg of vegetables;track veg.id){
+    <div class="container"></div>
+<div class="card">
+    <img class="image" [src]="veg.image" [alt]="veg.name">
+    <button type="button" class=" off"> {{veg.discount}}</button>
+    <button type="button" class="bt">{{veg.loc}}</button>
+    <p class="name1">{{veg.fresh}} </p>
+    <p class="name">{{veg.name}}</p>
+    <label></label>
+
+    <select class="sel">
+
+        <option value="5kg">5kg</option>
+        <option value="2kg">2kg</option>
+        <option value="1kg">1kg</option>
+    </select>
+    <p class="price">{{veg.price}}</p>
+    <div class="mix">
+        <button type="button" class="btn">
+            <i class="bi bi-heart"></i>
+        </button>
+        <button type="button"(click)="addtocart(veg)" class="button">Add</button>
+    </div>
+</div>
+}
+<button type=""button (click)="cart()"> cart</button>
