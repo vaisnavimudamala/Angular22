@@ -1,0 +1,48 @@
+.pocoimg{
+    display:flex
+}
+.card {
+  width: 250px;
+  margin-right: auto;
+  margin-left: 0;
+      margin-left: 20px;
+    margin-top: 100px;
+}
+.image1{
+        width: 100px;
+            margin-left: 10px;
+    margin-top: 15px;
+}
+.p1{
+        font-size: 20px;
+    margin-top: 20px;
+}
+.productsdispaly{
+        display: flex;
+}
+.pc1{
+    
+    
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+
+
+.cart-btn{
+    
+    border: 1px solid grey;
+        
+    background-color: green;
+    color: white;
+    padding: 5px;
+    margin-top: 2px;
+    border-radius: 5px;     margin-right: 10px;
+        margin-bottom: 10px;
+}
+.header1 .bi-cart{
+   display: flex;
+  justify-content: flex-end; /* Move to right corner */
+  align-items: center;
+    font-size: 30px;
+}

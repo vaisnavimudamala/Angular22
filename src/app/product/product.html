@@ -1,0 +1,65 @@
+
+<div class="card">
+<form [formGroup]="product" (ngSubmit)="Submit()">
+         
+   <h1 class="PR"> Product Register</h1>
+<div class="pidtotal">
+    <label class="Pid">
+        Product Id :
+    </label>
+<input type="text"  class="productid" placeholder="Enter Product id deatils" formControlName="productid" ><br>
+</div>
+
+<div class="pidname">
+  <label class="Pname">
+        Product Name :
+    </label>
+<input type="text" class="productname" placeholder="Enter Product Name" formControlName="productname" ><br>
+
+</div>
+
+<div class="pidescription">
+  <label class="pde">
+        Product description :
+    </label>
+<input type="text" class="pd" placeholder="Enter Product description" formControlName="productdescriprtion" ><br>
+</div>
+
+<button  class="submit" > Product Submit Form</button>
+
+</form>
+
+</div>
+
+
+
+
+@if (formvalue.length>0) {
+  <table  border="1">
+    <thead>
+      <tr>
+        <th>Productid</th>
+        <th>Productname</th>
+        <th>Productdescription</th>
+        <th>Delete</th>
+        <th>Update</th>
+      </tr>
+    </thead>
+
+    <tbody>
+         @for (item of formvalue; track $index) {
+      <tr>
+        <td>{{ item.productid }}</td>
+        <td>{{ item.productname }}</td>
+        <td>{{ item.productdescriprtion }}</td>
+        <td >
+            <button (click)="Delete($index)">delete</button></td>
+            <td >
+            <button (click)="Update($index)">Update</button></td>
+       
+      </tr>
+     
+    }
+    </tbody>
+  </table>
+}

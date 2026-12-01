@@ -1,0 +1,15 @@
+<p>employeedetails works!</p>
+@for (student of students; track student.id) {
+  <div>
+    <h3>{{ student.name }}</h3>
+    <p>Age: {{ student.age }}</p>
+    <p>Course: {{ student.course }}</p>
+    <p>Marks: {{ student.marks }}</p>
+  </div>
+}
+<button (click)="setData()">Save Students</button>
+
+<button (click)="savedata()">Get Students</button>
+
+<button (click)="removedata()">remove Students</button>
+

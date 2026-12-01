@@ -1,0 +1,94 @@
+<p>register works!</p>
+
+<div class="card">
+<form  [formGroup]="data" (ngSubmit)="register()">
+         
+   <h1 class="RR"> Register</h1>
+<div class="Fn">
+    <label class="Pid">
+        First Name:
+    </label>
+<input type="text"  class="firstname" placeholder="Enter First name" formControlName="firstname" ><br>
+@if (data.controls['firstname'].touched &&
+     data.controls['firstname'].errors?.['required'])
+     {
+ <span class="fnn"> This field is required</span>
+     }
+</div>
+
+<div class="lastname">
+  <label class="lname">
+        Last Name :
+    </label>
+<input type="text" class="latname" placeholder="Enter Last Name" formControlName="lastname" ><br>
+@if(data.controls['lastname'].touched && 
+    data.controls['lastname'].errors?.['required'])
+    {
+        <span class="fnn"> This Field is required</span>
+    }
+</div>
+
+<div class="email">
+  <label class="em">
+        Email:
+    </label>
+<input type="text" class="mail" placeholder="Enter Email Detaila" formControlName="email" ><br>
+@if(data.controls['email'].touched && 
+ data.controls['email'].errors?.['required'])
+ {
+    <span class="fnn"> This field is required</span>
+ }
+
+
+</div>
+
+
+<div class="pass">
+  <label class="pde">
+        Password :
+    </label>
+<input type="text" class="pd" placeholder="Enter Password" formControlName="password" ><br>
+@if(data.controls['password'].touched &&
+data.controls['password'].errors?.['required']){
+    <span class="fnn"> This field is required</span>
+}
+</div>
+
+
+<div class="password">
+  <label class="pde">
+        confirmPassword :
+    </label>
+<input type="text" class="cp" placeholder="Enter  confirm Password" formControlName="confirmpassword" ><br>
+@if(data.controls['confirmpassword'].touched &&
+data.controls['confirmpassword'].errors?.['required']){
+    <span class="fnn"> This field is required</span>
+}
+</div>
+
+
+<button  class="Register" > Register</button>
+
+<div class="pl">
+<p class="aa"> Already have an account</p> <a  class="rl" routerLink="/login">Login</a> 
+</div>
+</form>
+
+</div>
+<router-outlet></router-outlet>
+
+<h2>{{ count | i18nPlural: pluralMap }}</h2>
+
+ custom pipeline::{{ description() | pipeline :50}}<br>
+
+@for(emp of employees; track emp.id){
+
+   
+custom employee::: &nbsp;&nbsp;name: {{emp.name}}&nbsp;&nbsp;<br>&nbsp;&nbsp;
+   role:{{emp.role | role }}&nbsp;&nbsp;<br>&nbsp;&nbsp;
+}
+<h2> {{title | uppercase}}</h2>
+<h2> {{title | lowercase}}</h2>
+<h2>{{INR |currency:'EUR' }}</h2>
+{{today | date}}
+{{ INR | number:'1.4-2' }}

@@ -1,0 +1,36 @@
+<p>cart works!</p>
+@for(cart of cartlists;track cart.id){
+    <div class="container"></div>
+<div class="card">
+    <img class="image" [src]="cart.image" [alt]="cart.name">
+    <button type="button" class=" off"> {{cart.discount}}</button>
+    <button type="button" class="bt">{{cart.loc}}</button>
+    <p class="name1">{{cart.fresh}} </p>
+    <p class="name">{{cart.name}}</p>
+    <label></label>
+
+    <select class="sel">
+
+        <option value="5kg">5kg</option>
+        <option value="2kg">2kg</option>
+        <option value="1kg">1kg</option>
+    </select>
+    <p class="price">{{cart.price}}</p>
+    <div class="mix">
+        <button type="button" class="btn">
+            <i class="bi bi-heart"></i>
+        </button>
+        <button type="button" class="button">Add</button>
+        <button type="button" (click)="remove(cart.id)" class="button">
+    Remove
+</button>
+    </div>
+</div>
+}
+<button type="button" (click)="calculateTotal()" class="button">
+    Check Total Price
+</button>
+
+<h3>Total Price: ₹{{totalPrice}}</h3>
+
+<button tyep="button" (click)="back()" >back</button>
