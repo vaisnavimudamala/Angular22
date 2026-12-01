@@ -3,7 +3,7 @@
 <button (click)="addUser()">Add User</button>
 
 @for (item of data; track item.id) {
-  <h2>Address: {{ item.address?.city ?? item.address }}</h2>
+  Address<h2>Address: {{ item.address?.city ?? item.address }}</h2>
   <h2>Email: {{ item.email }}</h2>
   <hr>
 }
